@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - AudiExclusive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Audi<span>Exclusive</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Acasă</a></li>
+                <li><a href="masini.html">Mașini de vânzare</a></li>
+                <li><a href="contact.html" class="activ">Contact & Test-Drive</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2 class="titlu-sectiune">Contactează-ne sau Programează un Test-Drive</h2>
+        
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Unde ne găsești?</h3>
+                <p><strong>Adresă:</strong> Șoseaua Alba Iulia nr. 19, Sibiu</p>
+                <p><strong>Telefon:</strong> 0722 060 008</p>
+                <p><strong>Email:</strong> vanzari@audiexclusive.ro</p>
+                <p><strong>Program:</strong> Luni - Vineri: 09:00 - 18:00</p>
+            </div>
+
+            <form class="contact-form">
+                <label for="nume">Nume complet:</label>
+                <input type="text" id="nume" placeholder="Ex: Popescu Andrei" required>
+
+                <label for="telefon">Telefon:</label>
+                <input type="tel" id="telefon" placeholder="Ex: 0740 123 456" required>
+
+                <label for="masina">Mașina dorită:</label>
+                <select id="masina">
+                    <option value="bmw">Audi A4 4.0 TDI</option>
+                    <option value="audi">Audi Q8 4.0 TFSI Quattro</option>
+                    <option value="mercedes">Audi A8L 3.0 TDI</option>
+                </select>
+
+                <label for="mesaj">Mesaj / Data dorită pentru Test-Drive:</label>
+                <textarea id="mesaj" rows="4" placeholder="Scrie detaliile aici..."></textarea>
+
+                <button type="submit" class="btn">Trimite Cererea</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AutoElite România. Toate drepturile rezervate.</p>
+    </footer>
+
+</body>
+</html>
